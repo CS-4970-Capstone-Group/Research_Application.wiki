@@ -17,3 +17,5 @@ Involved medical terms that are relevant to the subject matter that is handled b
 **[GERD]** Gastroesophageal Reflux Disease: Back-flow of stomach acid into areas of the esophagus. 
 
 **[LOS]** Length of Stay (days)
+
+**[Ejection Fraction]**An ejection fraction (EF) is the volumetric fraction (or portion of the total) of fluid (usually blood) ejected from a chamber (usually the heart) with each contraction (or heartbeat). It can refer to the cardiac atrium,[1] ventricle,[2] gall bladder,[3] or leg veins,[4] although if unspecified it usually refers to the left ventricle of the heart. EF is widely used as a measure of the pumping efficiency of the heart and is used to classify heart failure types. It is also used as an indicator of the severity of heart failure, although it has recognized limitations.
